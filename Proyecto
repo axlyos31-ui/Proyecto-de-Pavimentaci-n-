@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Eco-Pavimento – Axel Yael Ortega</title>
+  <style>
+    body { font-family: Arial; background: #f6f8fa; padding: 20px; }
+    .card { background: #fff; padding: 20px; border-radius: 10px; max-width: 800px; margin: auto; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    h1 { color: #0b74da; }
+    h2 { margin-top: 20px; color: #062a4f; }
+    p { line-height: 1.5; }
+    ul { margin-top: 8px; }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h1>Proyecto de Eco-Pavimento con Material Reciclado</h1>
+  <p><strong>Alumno:</strong> Axel Yael Ortega Salazar</p>
+  <p><strong>Ubicación:</strong> San José Morelos, Puebla</p>
+
+  <h2>Mejoras que podría realizar a mi Lienzo Canvas</h2>
+  <p>
+    Para mejorar este modelo, puedo integrar herramientas digitales que permitan reportar baches mediante fotos y geolocalización, 
+    lo que ayuda a priorizar reparaciones. También debo reforzar la propuesta de valor digital, mostrando transparencia del proceso 
+    de reciclaje. Incluir costos de app, mapas digitales y servidores garantizará un modelo más sólido y preparado.
+  </p>
+
+  <h2>¿Enfrentaría los desafíos para implementar mi modelo digital?</h2>
+  <p>
+    Sí, estoy dispuesto a enfrentarlos porque la digitalización permite una participación más activa de la comunidad, agiliza reportes, 
+    mejora la organización de rutas y aumenta la transparencia del proyecto. Aunque implica aprender nuevas herramientas, 
+    los beneficios son mayores.
+  </p>
+
+  <h2>Ventajas y desafíos del modelo digital</h2>
+
+  <h3>Ventajas</h3>
+  <ul>
+    <li>Reportes inmediatos con foto y ubicación.</li>
+    <li>Transparencia en el uso de material reciclado.</li>
+    <li>Mayor eficiencia en organización de reparaciones.</li>
+  </ul>
+
+  <h3>Desafíos</h3>
+  <ul>
+    <li>Costos de desarrollo digital y mantenimiento.</li>
+    <li>Necesidad de alfabetización digital para usuarios.</li>
+    <li>Dependencia de conexión estable para reportes.</li>
+  </ul>
+</div>
+
+</body>
+</html>
